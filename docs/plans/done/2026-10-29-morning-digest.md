@@ -1,6 +1,6 @@
 ---
 plan: morning-digest
-status: ready
+status: done
 owner: rook
 opened: 2026-10-29
 ---
@@ -77,3 +77,13 @@ page again with `LANE_MARKER` unset (the banner reads "no marker set") and uploa
 link. Move this plan to `docs/plans/done/` with its issue list.
 
 Done when: the preview link no longer shows the lane marker.
+
+## Issues
+
+- [#1 Read nightly run logs](https://github.com/lukasikgrzegorz/s01e04-rig-handover/issues/1)
+- [#2 Render the digest page](https://github.com/lukasikgrzegorz/s01e04-rig-handover/issues/2)
+- [#3 Serve digest JSON](https://github.com/lukasikgrzegorz/s01e04-rig-handover/issues/3)
+- [#4 Link nightly digests from the status board](https://github.com/lukasikgrzegorz/s01e04-rig-handover/issues/4)
+- [#5 Test HTML and JSON digest routes](https://github.com/lukasikgrzegorz/s01e04-rig-handover/issues/5)
+- [#6 Publish the HTML preview for review](https://github.com/lukasikgrzegorz/s01e04-rig-handover/issues/6)
+- [#7 Remove the preview marker and archive the plan](https://github.com/lukasikgrzegorz/s01e04-rig-handover/issues/7)
