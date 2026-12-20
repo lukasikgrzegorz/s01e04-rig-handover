@@ -41,7 +41,7 @@ describe('digest routes', () => {
     expect(page.status).toBe(200);
     expect(api.status).toBe(200);
     const html = await page.text();
-    const rows = await api.json<DigestRow[]>();
+    const rows: DigestRow[] = await api.json();
     expect(rows.map((row) => row.job)).toEqual(['alpha-job', 'zebra-job']);
     expect(html).toContain('alpha-job');
     expect(html).toContain('zebra-job');
@@ -72,7 +72,7 @@ describe('digest routes', () => {
     expect(html).toContain('Malformed lines: 1');
     expect(html).toContain('alpha-job');
     expect(html).toContain('zebra-job');
-    const rows = await api.json<DigestRow[]>();
+    const rows: DigestRow[] = await api.json();
     expect(rows.map((row) => row.job)).toEqual(['alpha-job', 'zebra-job']);
   });
 });
